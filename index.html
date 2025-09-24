@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário com Eventos DOM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sistema de Cadastro</h1>
+            <p>Preencha os campos abaixo para se cadastrar</p>
+        </header>
+
+        <main>
+            <!-- Formulário de cadastro -->
+            <form id="cadastroForm" class="formulario">
+                <h2>Dados Pessoais</h2>
+                
+                <div class="campo">
+                    <label for="nome">Nome de Usuário:</label>
+                    <input type="text" id="nome" name="nome" autocomplete="username" required>
+                    <span class="erro" id="erroNome"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" autocomplete="new-password" required>
+                    <span class="erro" id="erroSenha"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" autocomplete="tel" required>
+                    <span class="erro" id="erroTelefone"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="dataNascimento">Data de Nascimento:</label>
+                    <input type="date" id="dataNascimento" name="dataNascimento" autocomplete="bday" required>
+                    <span class="erro" id="erroDataNascimento"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="exemplo@email.com" autocomplete="email" required>
+                    <span class="erro" id="erroEmail"></span>
+                </div>
+
+                <div class="botoes">
+                    <button type="submit" id="btnEnviar">Cadastrar</button>
+                    <button type="reset" id="btnLimparForm">Limpar Formulário</button>
+                </div>
+            </form>
+
+            <!-- Área para exibir os dados cadastrados -->
+            <section class="area-dados">
+                <div class="cabecalho-dados">
+                    <h2>Usuários Cadastrados</h2>
+                    <button id="btnLimparLista" class="btn-limpar">Limpar Lista</button>
+                </div>
+                <div id="listaDados" class="lista-dados">
+                    <p class="lista-vazia">Nenhum usuário cadastrado ainda.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
